@@ -4,6 +4,16 @@
 
 <a id="top"></a>
 
+## 截图 / Screenshots
+
+### 主界面 / Main window
+
+![主界面 / Main window](docs/screenshots/main.png)
+
+### 游戏详情 / Game details
+
+![游戏详情 / Game details](docs/screenshots/game-dialog.png)
+
 <a id="zh"></a>
 ## 中文说明
 
@@ -44,7 +54,7 @@
 - `使用说明.txt`：程序内“使用说明”按钮会优先打开它
 - `Switch金手指总目录.html`：浏览器版总目录（只读浏览用）
 
-> 编译好的 exe 超过 GitHub 普通文件 100 MB 限制，放在 Releases 中；Release 同时提供完整可运行包（exe + 数据 + 封面）。
+> 编译好的 exe 超过 GitHub 普通文件 100 MB 限制，放在 Releases 中；Release 同时提供完整可运行包（exe + 数据 + 封面）。Release 中的独立 exe 资产名为 `SwitchCheatManager.exe`（内容与 `Switch金手指管理器.exe` 相同；GitHub 会过滤非 ASCII 资产名），完整包 zip 内保留中文文件名。
 
 ### 使用
 
@@ -199,7 +209,7 @@ This repository includes the complete data and assets:
 - `使用说明.txt`: the in-app Help button opens this file first
 - `Switch金手指总目录.html`: browser-based catalog (read-only browsing)
 
-> The compiled executable exceeds GitHub's 100 MB regular file limit, so it is attached to Releases. The Release also provides a complete ready-to-run package (exe + data + covers).
+> The compiled executable exceeds GitHub's 100 MB regular file limit, so it is attached to Releases. The Release also provides a complete ready-to-run package (exe + data + covers). The standalone Release asset is named `SwitchCheatManager.exe` (same binary as `Switch金手指管理器.exe`; GitHub filters non-ASCII asset names), while the zip keeps the original Chinese filename.
 
 ### Usage
 
