@@ -1,0 +1,13 @@
+{
+	"PlayerInstacneId": 4000001,
+	"PlayerActorId": 1,
+	"PlayerPosition": {
+		"x": -4.77,
+		"y": -3.22,
+		"z": 40.48
+	},
+	"Money": 900000000,
+	"InitItems": [
+	{"id":2070003,"number":1}
+	]
+}

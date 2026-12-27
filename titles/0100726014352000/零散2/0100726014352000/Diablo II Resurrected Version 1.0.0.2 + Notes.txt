@@ -1,0 +1,50 @@
+Notes From The Author:
+New and improved version.
+
+Now you can just used it like normal, no need to worry about the state of what you have, just need to know you can't hack something that you don't have. Now the code should not harm your game, it will just not do anything if you have zero.
+
+You can see the new money and XP immediately. Upgrade points and skill points screen don't update until you use the point.
+
+Template to Manually Edit Stats:
+
+[Diablo® II: Resurrected™ 1.0.0.2 TID: 0100726014352000 BID: 7E78CC35BAF51EA2]
+
+[search then hack v2]
+580E0000 029D5688 
+580E1000 00000168 
+580E1000 00000088 
+30550000 00000002 
+989FE030
+580F1000 00000080 
+780F0000 00000024 
+30000000 00000010 
+9811F100 00000000 00000004 
+54011000 00000000 
+C0451400 00040000 < ID
+640F0000 00000000 0000001E < HEX value
+94900100 00000001 
+20000000 
+780F0000 00000008 
+31000000 
+780E1000 00000050 
+31550000
+
+[By TomSwitch]
+
+[Stat ID By GamerJin]
+00 - strength
+01 - energy
+02 - Dexterity
+03 - Vitality
+04 - stats points
+05 - skill points
+06 - current life
+07 - max life
+08 - current mana
+09 - max mana
+0A - current stamina
+0B - max stamina
+0C - Level
+0D - Current Exp
+0E - Gold
+1E - Next Lvl Value

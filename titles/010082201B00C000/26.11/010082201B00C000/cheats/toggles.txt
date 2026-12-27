@@ -1,0 +1,8 @@
+[Infinite Ammo]
+true
+[hp]
+false
+[gold mov]
+false
+[gold add]
+true
