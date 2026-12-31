@@ -154,6 +154,12 @@ python build_tdb.py <US.en.json> <titledb.json>
 python gen_meta.py <merged3.json> <meta.json>
 ```
 
+## Version history
+
+| Version | Notes | Download |
+| --- | --- | --- |
+| [v1.0.0](https://github.com/yiayiz/SwitchCheatManager/releases/tag/v1.0.0) (latest) | First release: card-based game list, search / filter / sort, copy cheat packs to the Atmosphere SD card, conflict handling, metadata sync, manual metadata editing, log panel | [SwitchCheatManager-v1.0.0-win-x64.zip](https://github.com/yiayiz/SwitchCheatManager/releases/download/v1.0.0/SwitchCheatManager-v1.0.0-win-x64.zip) (full package) · [SwitchCheatManager.exe](https://github.com/yiayiz/SwitchCheatManager/releases/download/v1.0.0/SwitchCheatManager.exe) (standalone exe) |
+
 ## Notes
 
 - The first metadata sync downloads about 90 MB of `US.en.json` from GitHub, with a `ghproxy.net` mirror as fallback.

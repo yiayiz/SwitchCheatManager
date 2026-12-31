@@ -154,6 +154,12 @@ python build_tdb.py <US.en.json> <titledb.json>
 python gen_meta.py <merged3.json> <meta.json>
 ```
 
+## 版本历史
+
+| 版本 | 说明 | 下载 |
+| --- | --- | --- |
+| [v1.0.0](https://github.com/yiayiz/SwitchCheatManager/releases/tag/v1.0.0)（最新） | 首个版本：卡片式游戏列表、搜索 / 筛选 / 排序、金手指包复制到 Atmosphere TF 卡、冲突处理、资料补全、手动编辑资料、日志面板 | [SwitchCheatManager-v1.0.0-win-x64.zip](https://github.com/yiayiz/SwitchCheatManager/releases/download/v1.0.0/SwitchCheatManager-v1.0.0-win-x64.zip)（完整包）· [SwitchCheatManager.exe](https://github.com/yiayiz/SwitchCheatManager/releases/download/v1.0.0/SwitchCheatManager.exe)（独立 exe） |
+
 ## 注意事项
 
 - 首次“补全新游戏资料”需要下载约 90 MB 的 `US.en.json`，默认从 GitHub 获取，失败时会尝试 `ghproxy.net` 镜像。
